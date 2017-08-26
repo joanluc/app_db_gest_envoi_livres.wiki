@@ -1,4 +1,13 @@
-# Welcome to the app_db_gest_envoi_livres wiki!
+# Bienvenu sur le wiki de app_db_gest_envoi_livres !
+# Application de base de données pour la gestion des envois de livres gratuits
+
+Pour les structures (librairies, centre culturel, journaux ...), il faut les infos générales (nom, adresse, tel, mail, représentant, groupement), le type de structure (lib, presse, gsc ou blog), un contact associé et pour chaque livre si un SP a été envoyé et quand (booléen pour l’envoi + champ avec « char » pour la date/"inconnu" si ça a été envoyé mais on sait plus quand). Certaines librairies ont un envoi systématique (all ou par genre).
+
+Pour les contacts (responsables de librairie, blogueurs ...), il faut le même genre d’informations générales que pour les structures avec toutes les structures auxquelles ils sont associés. Il faut que ça soit lié pour que ça change automatiquement si il y a un changement d’emploi. Il faut pouvoir choisir le contact plutôt que la structure pour l’envoi pour pouvoir avoir l’adresse perso sur la liste d’envoi. Et il faut faire en sorte que ça ne fasse pas de doublons entre les contacts et les structures lors des envois.
+
+Pour les envois, il faut pouvoir choisir le titre qui nous intéresse et avoir la liste de tous les envois à faire. Il faut aussi pouvoir spécifier lors des recherches si on veut une liste des envois pour le livre seul ou pour un envoi groupé (utiliser la date d’envoi ?).
+
+Pour les recherches au niveau des contacts et des structures, il faudrait faire des tags pour chaque info pour avoir un large champs de recherche.
 
 ## Création d'un livre	
 1. le titre s'affiche directement dans le champ correspondant de l'interface (la partie SP des fiches ou tu parles d’un autre champ?)	
